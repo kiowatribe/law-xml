@@ -260,12 +260,12 @@
       <text class="center">LAW AND ORDER CODE</text>
       <text class="center">TITLE</text>
       <text class="center">JUVENILE PROCEDURE</text>
-      <section>
+      <section id="Sec.1">
         <num>1</num>
         <heading>Citation</heading>
         <text><cite path="attachments|law">This Act</cite> may be cited as The Juvenile Procedure Act.</text>
       </section>
-      <section>
+      <section id="Sec.2">
         <num>2</num>
         <heading>Purpose</heading>
         <text>The purposes of <cite path="attachments|law">this Act</cite> are to:</text>
@@ -291,7 +291,7 @@
           <text>In order to carry out these purposes, the provision of <cite path="attachments|law">this Act</cite> shall be liberally construed.</text>
         </para>
       </section>
-      <section>
+      <section id="Sec.3">
         <num>3</num>
         <heading>Definitions</heading>
         <text>Unless the context otherwise requires, as used in <cite path="attachments|law">this Act</cite>, the term:</text>
@@ -552,7 +552,7 @@
           <text>"Tribal Court" shall mean the Tribal District Court.</text>
         </para>
       </section>
-      <section>
+      <section id="Sec.4">
         <num>4</num>
         <heading>Place of Sitting</heading>
         <text>The Juvenile Division of the District Court shall maintain offices and in the same place the District Court sits, <u>provided</u>, that The Juvenile Division, in a transfer proceeding or where otherwise necessary and expedient in the interest of justice and economy, with the approval of The Chief Judge, may sit anywhere within the territorial limits of the United States.</text>
